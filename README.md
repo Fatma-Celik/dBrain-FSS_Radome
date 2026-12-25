@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="gorseller/logo.png" alt="Proje logosu" width="220">
+<img src="gorseller/uni_logo.png" alt="KTO Karatay Üniversitesi logosu" height="120">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="gorseller/logo.png" alt="dBrain logosu" height="120">
 
 # FSS Radom Projesi
 
@@ -27,6 +29,19 @@ Hangi frekansın geçeceğini birim hücrenin şekli, boyutları ve malzemesi be
 
 Proje sonunda kullanıcı geçirmek istediği frekans bandını ve iletim seviyesini girecek, araç da uygun birim hücre boyutlarını ve beklenen frekans yanıtını gösterecek.
 
+### Hedeflediğimiz Frekans Yanıtı
+
+Amacımız, X bandının tamamında (8–12 GHz) sinyali en az kayıpla geçiren, bu bandın dışında ise zayıflatan en uygun birim hücre tasarımını bulmak.
+
+<div align="center">
+<img src="gorseller/hedef_grafik.png" alt="Hedeflenen S11 ve S21 grafiği" width="650">
+<br>
+<em>Hedeflenen frekans yanıtı</em>
+</div>
+
+- **8–12 GHz:** S21 > −1 dB. Sinyalin en az %79'u bandın her noktasında geçmeli.
+- **7 GHz altı ve 13 GHz üstü:** S21 < −10 dB. Sinyalin en fazla %10'u geçmeli.
+
 ## Ekip
 
 | Ad | Bölüm | Projedeki alanı | Bağlantı |
@@ -38,7 +53,7 @@ Proje sonunda kullanıcı geçirmek istediği frekans bandını ve iletim seviye
 
 ## Gantt Şeması ve İş Paketleri
 
-📅 [Gantt şemasını ve iş paketlerini görüntüle](https://docs.google.com/spreadsheets/d/1VXr51eUqTgNy-20GvmKU0K-t2K6wSMNw/edit)
+📅 [Gantt şemasını ve iş paketlerini görüntüle](https://docs.google.com/spreadsheets/d/1PZLUcp3OKiiRsKTa2b8uq7dIN-BK2yBPXJk341bIR7Q/edit?usp=sharing)
 
 ---
 
@@ -284,7 +299,6 @@ Kaydedilen 241 tasarım arasında 8–12 GHz bandındaki en iyi sonuç: p = 6,90
 └── gorseller/     README görselleri
 ```
 
-- Klasör ve dosya adlarında Türkçe karakter ve boşluk kullanılmaz.
 - Commit etiketleri: `[EE]`, `[CENG]`, `[IE]`
 - `veri/` içindeki dosyanın üzerine yazılmaz, yeni sürüm yeni adla eklenir.
 
