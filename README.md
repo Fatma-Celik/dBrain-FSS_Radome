@@ -6,7 +6,7 @@
 
 # FSS Radom Projesi
 
-**Makine Öğrenmesi Tabanlı Vekil Modellerle Frekans Seçici Yüzey Radom Tasarımı**
+**Makine Öğrenmesi Tabanlı Vekil Modellerle Frekans Seçici Yüzey Radom Tasarımı ve Optimizasyonu**
 
 KTO Karatay Üniversitesi · Mühendislik ve Doğa Bilimleri Fakültesi · Bitirme Projesi 2026–2027
 
