@@ -53,7 +53,21 @@ Amacımız, X bandının tamamında (8–12 GHz) sinyali en az kayıpla geçiren
 
 ## Gantt Şeması ve İş Paketleri
 
-📅 [Gantt şemasını ve iş paketlerini görüntüle](https://docs.google.com/spreadsheets/d/1PZLUcp3OKiiRsKTa2b8uq7dIN-BK2yBPXJk341bIR7Q/edit?usp=sharing)
+<div align="center">
+<img src="gorseller/gantt.png" alt="Gantt şeması: yedi iş paketinin zaman planı" width="900">
+</div>
+
+<details>
+<summary><b>📅 Tüm görevleri göster</b></summary>
+<br>
+
+<div align="center">
+<img src="gorseller/gantt_semasi.png" alt="Ayrıntılı Gantt şeması: 39 görev" width="900">
+</div>
+
+</details>
+
+</details>
 
 ---
 
