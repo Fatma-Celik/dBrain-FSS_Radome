@@ -36,6 +36,18 @@ end
 kati = invoke(mws, 'Solid');
 assert(invoke(kati, 'GetVolume', 'FSS:cu_top_1') > 0, 'Alt bakir (cu_top_1) bulunamadi');
 
+% Ayarları önce göster, sonra açıkça yaz (kopyada eksik kalmış olabilir)
+invoke(mws, 'DeleteResults');                     % eski 6 GHz'lik sonuçlar silinsin
+adlar = {'h', 'eps', 'lossT', 't'};
+deger = [1.6, 4.4, 0.02, 0.035];
+for j = 1:numel(adlar)
+    fprintf('%s: dosyada %g, istenen %g\n', adlar{j}, ...
+        invoke(mws, 'RestoreDoubleParameter', adlar{j}), deger(j));
+    invoke(mws, 'StoreDoubleParameter', adlar{j}, deger(j));
+end
+invoke(mws, 'AddToHistory', 'frekans araligi 2-18 GHz', ...
+    'Solver.FrequencyRange "2", "18"');
+
 m = [4.4 4.4 4.4 5.0 5.0 5.0];                    % m = a - w
 w = [0.4 0.8 1.4 0.4 0.8 1.4];
 figure; hold on; grid on
@@ -50,6 +62,9 @@ for i = 1:numel(m)
         end
         s = oku(mws);                             % 2-4 GHz aşımı olabilir, aşağıda bak
     end
+    fprintf('Cozulen aralik: %.2f - %.2f GHz\n', min(s.f), max(s.f));
+    assert(abs(min(s.f) - 2) < 0.01 && abs(max(s.f) - 18) < 0.01, ...
+        'Frekans araligi 2-18 GHz degil, durduruldu');
     q = s.f >= 3.999;
     f = s.f(q);  dB = 20*log10(abs(s.S21(q)));
     E = max(abs(s.S11(q)).^2 + abs(s.S21(q)).^2);
