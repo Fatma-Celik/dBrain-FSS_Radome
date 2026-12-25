@@ -1,0 +1,13 @@
+# CST sonuç klasörleri (.cst dosyası yüklenir, yanındaki klasör yüklenmez)
+elektrik/cst_modelleri/*/
+
+# MATLAB geçici dosyaları
+*.asv
+*.m~
+
+# Python / Colab
+__pycache__/
+.ipynb_checkpoints/
+
+# Office geçici dosyaları
+~$*
